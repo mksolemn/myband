@@ -1,0 +1,9 @@
+# Local media library
+WEH8ME/
+
+# Local Codex state
+.agents/
+.video-wizard.config.json
+
+# Legacy local notes
+commans.txt
